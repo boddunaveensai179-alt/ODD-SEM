@@ -1,0 +1,92 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===== BODY (Footer at Bottom) ===== */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f4f6f8;
+}
+
+/* ===== HEADER ===== */
+.header {
+    background-color: #0d6efd;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header img {
+    height: 50px;
+}
+
+.header h1 {
+    font-size: 24px;
+}
+
+/* Logout Button */
+.header button {
+    background-color: red;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.header button a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* ===== MAIN CONTAINER ===== */
+.container {
+    flex: 1;
+    padding: 30px;
+}
+
+/* ===== SECTION (CARDS LAYOUT) ===== */
+.section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* ===== CARDS ===== */
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card h2 {
+    color: #0d6efd;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.5;
+}
+
+/* ===== FOOTER (BOTTOM) ===== */
+.footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
